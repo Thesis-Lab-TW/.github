@@ -1,6 +1,6 @@
 # Thesis Lab
 
-**English** | [繁體中文](https://github.com/Thesis-Lab-TW/.github/blob/main/profile/README.zh-TW.md)
+[![繁體中文](https://raw.githubusercontent.com/Thesis-Lab-TW/.github/main/profile/assets/lang-zh-tw.svg)](https://github.com/Thesis-Lab-TW/.github/blob/main/profile/README.zh-TW.md)
 
 We maintain open-source thesis templates for master's and PhD students in Taiwan, and we build Thesis Lab, a desktop thesis editor. From the cover page and abstract to the references, we turn the formatting rules common across universities into ready-to-use templates, so you can spend your time on research and writing.
 

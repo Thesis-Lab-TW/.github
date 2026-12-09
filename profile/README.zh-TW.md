@@ -1,6 +1,6 @@
 # Thesis Lab
 
-[English](https://github.com/Thesis-Lab-TW/.github/blob/main/profile/README.md) | **繁體中文**
+[![English](https://raw.githubusercontent.com/Thesis-Lab-TW/.github/main/profile/assets/lang-en.svg)](https://github.com/Thesis-Lab-TW/.github/blob/main/profile/README.md)
 
 我們為臺灣的碩博士生維護開源論文範本，也開發桌面論文編輯器 Thesis Lab。從封面、摘要到參考文獻，我們把各校常見的格式整理成可直接使用的範本，讓你把時間留給研究與寫作。
 
