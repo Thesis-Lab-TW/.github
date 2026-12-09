@@ -1,20 +1,22 @@
 # Thesis Lab
 
-我們為臺灣的碩博士生維護開源論文範本，也開發桌面論文編輯器 Thesis Lab。從封面、摘要到參考文獻，我們把各校常見的格式整理成可直接使用的範本，讓你把時間留給研究與寫作。
+**English** | [繁體中文](https://github.com/Thesis-Lab-TW/.github/blob/main/profile/README.zh-TW.md)
 
-## 開源論文範本
+We maintain open-source thesis templates for master's and PhD students in Taiwan, and we build Thesis Lab, a desktop thesis editor. From the cover page and abstract to the references, we turn the formatting rules common across universities into ready-to-use templates, so you can spend your time on research and writing.
 
-依照你習慣的工具選一套。兩套範本都有可編譯的論文範例，選好學校、填入論文資料後，就能從範例開始修改。
+## Open-source thesis templates
 
-- **Typst** 適合想用精簡語法撰寫並即時預覽的使用者。[查看 Typst 範本](https://github.com/Thesis-Lab-TW/tw-thesis-typ)
-- **LaTeX** 適合已經在用 LaTeX 或 Overleaf 的使用者。[查看 LaTeX 範本](https://github.com/Thesis-Lab-TW/tw-thesis-tex)
+Pick the one that matches the tool you already use. Both come with a sample thesis that compiles: choose your school, fill in your thesis details and start editing from the sample.
 
-送件前，請對照學校與系所最新的論文格式規定。
+- **Typst** suits you if you want a concise syntax with live preview. [View the Typst template](https://github.com/Thesis-Lab-TW/tw-thesis-typ)
+- **LaTeX** suits you if you already use LaTeX or Overleaf. [View the LaTeX template](https://github.com/Thesis-Lab-TW/tw-thesis-tex)
 
-## Thesis Lab 桌面編輯器
+Before you submit, check your thesis against the latest formatting rules of your university and department.
 
-如果你習慣用 Markdown，可以用 Thesis Lab 寫章節、插入公式與圖表、整理參考文獻，再套用學校版型輸出 PDF。寫作與排版可以在本機離線進行。[前往 Thesis Lab 官網](https://www.thesislab.app/)
+## Thesis Lab desktop editor
 
-## 一起維護範本
+If you prefer Markdown, use Thesis Lab to write chapters, insert equations, figures and tables, manage references, then apply your school's layout and export a PDF. Writing and typesetting work offline on your own computer. [Visit the Thesis Lab website](https://www.thesislab.app/)
 
-如果你發現版型和學校公告有出入，或想補上缺少的學校，歡迎到對應的範本回報。附上學校、系所和官方規範連結，能幫我們更快核對。[回報 Typst 範本問題](https://github.com/Thesis-Lab-TW/tw-thesis-typ/issues) · [回報 LaTeX 範本問題](https://github.com/Thesis-Lab-TW/tw-thesis-tex/issues)
+## Help maintain the templates
+
+If a layout differs from your school's published rules, or your school is missing, please report it in the matching template repository. Including the school, department and a link to the official rules helps us verify it faster. [Report a Typst template issue](https://github.com/Thesis-Lab-TW/tw-thesis-typ/issues) · [Report a LaTeX template issue](https://github.com/Thesis-Lab-TW/tw-thesis-tex/issues)
